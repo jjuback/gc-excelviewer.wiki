@@ -7,5 +7,6 @@ Version | Status | Comments
 4.0.50 | Stable | Equivalent to 4.0.45
 4.1.49 | Deprecated | Pre-release version, but Wijmo was not licensed properly
 4.1.51 | Pre-release | Added support for editing CSV and Excel files
+4.1.52 | Pre-release | Fixed issue with appending lines in CSV files
 
 
